@@ -1,4 +1,4 @@
-# Chris Sheldon’s portfolio
+# Chris Sheldon’s Portfolio
 My personal website, covering my military background, technical skills, projects and education.
 
 Live site: https://chris-sheldon24.github.io
